@@ -3,150 +3,137 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Gallery - Sajawat | Sofa Repair, Upholstery, Curtains &amp; Handloom Work</title>
-<meta name="description" content="Sajawat ka gallery - hamari karigari ke real photos. Sofa before/after, upholstery, curtains, handloom bedsheets, cushion covers aur chair repair dekhein."/>
+
+<!-- ===== PRIMARY SEO ===== -->
+<title>Gallery – Sofa Repair, Upholstery & Handloom Work in Ghaziabad, Noida | Sajawat</title>
+<meta name="description" content="Sajawat ka gallery – real photos of sofa repair, upholstery, curtain stitching & handloom work in Ghaziabad, Noida & Greater Noida West. Before/after sofa restoration, chairs, cushions. Call +91 9810314258."/>
+<meta name="keywords" content="sofa repair gallery Ghaziabad, sofa upholstery photos Noida, curtain stitching gallery Greater Noida West, handloom bedsheets photos, sofa before after Ghaziabad, chair repair gallery Noida"/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta name="author" content="Sajawat - Handloom & Sofa Repair"/>
+<link rel="canonical" href="https://sajawat.in/Gallery.html"/>
+
+<!-- ===== OPEN GRAPH ===== -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Gallery – Sofa Repair & Handloom Work in Ghaziabad, Noida | Sajawat"/>
+<meta property="og:description" content="Real photos of sofa repair, upholstery, curtains & handloom work in Ghaziabad, Noida & Greater Noida West."/>
+<meta property="og:url" content="https://sajawat.in/Gallery.html"/>
+<meta property="og:image" content="https://sajawat.in/assets/images/sofa-repair-gallery-ghaziabad.webp"/>
+<meta property="og:site_name" content="Sajawat"/>
+<meta property="og:locale" content="en_IN"/>
+
+<!-- ===== TWITTER ===== -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Gallery | Sajawat – Sofa Repair & Handloom in Ghaziabad, Noida"/>
+<meta name="twitter:description" content="Real photos of sofa repair, upholstery & handloom work in Ghaziabad, Noida & Greater Noida West."/>
+
+<!-- ===== GEO ===== -->
+<meta name="geo.region" content="IN-UP"/>
+<meta name="geo.placename" content="Ghaziabad, Greater Noida West, Noida"/>
+<meta name="geo.position" content="28.6139;77.2090"/>
+<meta name="ICBM" content="28.6139, 77.2090"/>
+
+<!-- ===== FAVICON & FONTS ===== -->
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛋️</text></svg>"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 
-<!-- ============ NEW: Call Float + Quote Modal Styles ============ -->
+<!-- ============ Call Float + Quote Modal Styles ============ -->
 <style>
-/* -------- Floating Call Button (RED, LIVE pulse) -------- */
 .call-float{
   position:fixed;right:20px;bottom:92px;z-index:951;
   width:58px;height:58px;border-radius:50%;
   background:linear-gradient(135deg,#ff3b3b,#c62828);
   display:grid;place-items:center;color:#fff;
   box-shadow:0 10px 30px rgba(229,57,53,.55),0 0 0 0 rgba(229,57,53,.6);
-  transition:transform .3s;
-  text-decoration:none;
+  transition:transform .3s;text-decoration:none;
 }
 .call-float:hover{transform:scale(1.08) rotate(-6deg)}
 .call-float::before,
 .call-float::after{
   content:'';position:absolute;inset:0;border-radius:50%;
-  border:2px solid #ff5252;
-  animation:callPing 2s ease-out infinite;
-  pointer-events:none;
+  border:2px solid #ff5252;animation:callPing 2s ease-out infinite;pointer-events:none;
 }
 .call-float::after{animation-delay:1s}
-@keyframes callPing{
-  0%   {transform:scale(1);   opacity:.9}
-  80%,100%{transform:scale(1.9);opacity:0}
-}
+@keyframes callPing{0%{transform:scale(1);opacity:.9}80%,100%{transform:scale(1.9);opacity:0}}
 .call-float svg{width:28px;height:28px;fill:#fff;position:relative;z-index:2}
-
-/* Live green dot */
 .call-float .live-dot{
   position:absolute;top:4px;right:4px;width:12px;height:12px;
   background:#4caf50;border-radius:50%;border:2px solid #fff;
-  animation:liveDot 1.2s ease-in-out infinite;
-  z-index:3;
+  animation:liveDot 1.2s ease-in-out infinite;z-index:3;
 }
 @keyframes liveDot{
   0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(76,175,80,.7)}
-  50%    {transform:scale(1.15);box-shadow:0 0 0 6px rgba(76,175,80,0)}
+  50%{transform:scale(1.15);box-shadow:0 0 0 6px rgba(76,175,80,0)}
 }
-
-/* -------- Quote Modal Overlay -------- */
 .qf-overlay{
   position:fixed;inset:0;z-index:99998;
-  background:rgba(18,14,11,.78);
-  backdrop-filter:blur(6px);
-  display:none;align-items:center;justify-content:center;
-  padding:20px;
+  background:rgba(18,14,11,.78);backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;padding:20px;
 }
 .qf-overlay.open{display:flex}
-
-/* -------- Quote Modal Box -------- */
 .qf-modal{
-  position:relative;
-  background:#fff;border-radius:20px;
+  position:relative;background:#fff;border-radius:20px;
   width:100%;max-width:480px;max-height:92vh;overflow-y:auto;
-  padding:30px 28px 26px;
-  box-shadow:0 30px 80px rgba(0,0,0,.35);
+  padding:30px 28px 26px;box-shadow:0 30px 80px rgba(0,0,0,.35);
   animation:qfPop .32s cubic-bezier(.17,.67,.35,1.2) both;
 }
-@keyframes qfPop{
-  from{transform:translateY(24px) scale(.94);opacity:0}
-  to  {transform:none;opacity:1}
-}
+@keyframes qfPop{from{transform:translateY(24px) scale(.94);opacity:0}to{transform:none;opacity:1}}
 .qf-close{
-  position:absolute;top:14px;right:14px;
-  width:36px;height:36px;border-radius:50%;
-  border:0;cursor:pointer;
-  background:#f2ebe1;color:#2b2320;
-  font-size:1rem;display:grid;place-items:center;
-  transition:.25s;
+  position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;
+  border:0;cursor:pointer;background:#f2ebe1;color:#2b2320;
+  font-size:1rem;display:grid;place-items:center;transition:.25s;
 }
 .qf-close:hover{background:#e53935;color:#fff;transform:rotate(90deg)}
-
 .qf-head{margin-bottom:22px;padding-right:34px}
-.qf-head h3{
-  font-family:'Playfair Display',Georgia,serif;
-  font-size:1.5rem;color:#2b2320;margin:0 0 6px;
-}
+.qf-head h3{font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;color:#2b2320;margin:0 0 6px}
 .qf-head p{font-size:.86rem;color:#8a7d72;margin:0;font-weight:300}
-
-/* Form fields */
 .qf-form{display:flex;flex-direction:column;gap:14px}
 .qf-field{display:flex;flex-direction:column;gap:6px}
-.qf-field label{
-  font-size:.78rem;font-weight:600;color:#4a3f38;
-  letter-spacing:.02em;text-transform:uppercase;
-}
-.qf-field input,
-.qf-field select,
-.qf-field textarea{
+.qf-field label{font-size:.78rem;font-weight:600;color:#4a3f38;letter-spacing:.02em;text-transform:uppercase}
+.qf-field input,.qf-field select,.qf-field textarea{
   font-family:'Poppins',sans-serif;font-size:.92rem;
-  padding:12px 14px;border-radius:10px;
-  border:1.5px solid #e6dccd;background:#faf6f0;color:#2b2320;
-  outline:none;transition:.22s;width:100%;box-sizing:border-box;
+  padding:12px 14px;border-radius:10px;border:1.5px solid #e6dccd;
+  background:#faf6f0;color:#2b2320;outline:none;transition:.22s;width:100%;box-sizing:border-box;
 }
-.qf-field input:focus,
-.qf-field select:focus,
-.qf-field textarea:focus{
-  border-color:#b5895a;background:#fff;
-  box-shadow:0 0 0 4px rgba(181,137,90,.15);
+.qf-field input:focus,.qf-field select:focus,.qf-field textarea:focus{
+  border-color:#b5895a;background:#fff;box-shadow:0 0 0 4px rgba(181,137,90,.15);
 }
 .qf-field textarea{resize:vertical;min-height:72px}
-
 .qf-submit{
   margin-top:6px;padding:14px 22px;border:0;border-radius:100px;
-  background:#25d366;color:#fff;font-family:inherit;
-  font-size:.95rem;font-weight:600;cursor:pointer;
-  display:flex;align-items:center;justify-content:center;gap:8px;
-  box-shadow:0 8px 20px rgba(37,211,102,.32);
-  transition:.25s;
+  background:#25d366;color:#fff;font-family:inherit;font-size:.95rem;font-weight:600;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;
+  box-shadow:0 8px 20px rgba(37,211,102,.32);transition:.25s;
 }
-.qf-submit:hover{
-  transform:translateY(-2px);
-  box-shadow:0 12px 26px rgba(37,211,102,.45);
-}
-
-.qf-note{
-  font-size:.74rem;color:#8a7d72;text-align:center;
-  margin-top:12px;font-weight:300;
-}
-
-/* Small phones */
+.qf-submit:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(37,211,102,.45)}
+.qf-note{font-size:.74rem;color:#8a7d72;text-align:center;margin-top:12px;font-weight:300}
 @media(max-width:560px){
   .qf-modal{padding:24px 20px 20px;border-radius:16px}
   .qf-head h3{font-size:1.25rem}
   .call-float{width:52px;height:52px;bottom:88px;right:16px}
   .call-float svg{width:24px;height:24px}
 }
+/* NEW: Service Areas strip on gallery page */
+.gallery-areas{padding:50px 0;background:#faf6f0;margin-top:20px}
+.gallery-areas h2{font-family:'Playfair Display',serif;text-align:center;font-size:1.8rem;color:#2b2320;margin-bottom:8px}
+.gallery-areas p.sub{text-align:center;color:#8a7d72;margin-bottom:30px;font-size:.95rem}
+.gallery-areas .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1100px;margin:0 auto;padding:0 20px}
+.gallery-areas .loc{display:block;background:#fff;padding:24px 22px;border-radius:14px;border:1px solid #e6dccd;text-decoration:none;color:inherit;transition:.3s;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.gallery-areas .loc:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(181,137,90,.18);border-color:#b5895a}
+.gallery-areas .loc h3{font-family:'Playfair Display',serif;font-size:1.15rem;color:#2b2320;margin:0 0 6px}
+.gallery-areas .loc p{font-size:.86rem;color:#8a7d72;margin:0 0 10px;line-height:1.5}
+.gallery-areas .loc .arrow{color:#b5895a;font-weight:600;font-size:.85rem}
 </style>
 </head>
 <body>
 
-<!-- Topbar -->
+<!-- Topbar (FIXED phone number) -->
 <div class="topbar">
   <div class="container">
-    <span>📞 +91 98XXX XXXXX &nbsp;|&nbsp; 🕘 Mon – Sun: 9 AM – 8 PM</span>
-    <span>🚚 Free Pickup &amp; Delivery Available</span>
+    <span>📞 +91 9810314258 &nbsp;|&nbsp; 🕘 Mon – Sun: 9 AM – 8 PM</span>
+    <span>🚚 Free Pickup &amp; Delivery in Ghaziabad, Noida &amp; Greater Noida West</span>
   </div>
 </div>
 
@@ -171,13 +158,13 @@
   </div>
 </header>
 
-<!-- Page hero -->
+<!-- Page hero (SEO H1 with locations) -->
 <div class="page-hero">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Gallery</div>
-    <h1>Hamari <em>Karigari</em></h1>
-    <p>Sofa restoration se lekar handloom products tak — yahan dekhiye hamare kaam ki asli tasveerein.
-       Har photo ek kahani kehta hai — quality, bharosa aur hunar ki.</p>
+    <h1>Sofa Repair &amp; Handloom Work Gallery – Ghaziabad, Noida &amp; Greater Noida West</h1>
+    <h2 style="font-size:1.3rem;font-weight:400;color:#fff;margin:12px 0 14px;opacity:.95">Hamari <em>Karigari</em> ki Jhalak</h2>
+    <p>Real photos of sofa restoration, upholstery, curtain stitching, handloom bedsheets, chair repair &amp; cushion covers — completed by Sajawat in Ghaziabad, Noida &amp; Greater Noida West.</p>
   </div>
 </div>
 
@@ -199,345 +186,331 @@
 
     <p class="gallery-count"><b id="galleryCount">0</b> kaam dikh rahe hain</p>
 
-    <!-- Gallery grid -->
+    <!-- Gallery grid - ALL ALT TEXTS SEO-OPTIMIZED with location + service -->
     <div class="gallery-grid" id="galleryGrid">
 
       <!-- ============ SOFA REPAIR ============ -->
-      <div class="gitem" data-cat="sofa" data-cap="Sofa Frame Restoration" data-sub="Workshop view — old frame being rebuilt">
+      <div class="gitem" data-cat="sofa" data-cap="Sofa Frame Restoration" data-sub="Workshop view — old frame being rebuilt in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ca7c130a15d4.jpg" alt="Sofa repair workshop" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ca7c130a15d4.jpg" alt="Sofa frame restoration workshop in Ghaziabad by Sajawat – before and after repair" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Sofa Frame Restoration</b><span>Workshop view</span></div>
       </div>
 
-      <div class="gitem" data-cat="sofa" data-cap="Foam Replacement" data-sub="High-density foam fitting">
+      <div class="gitem" data-cat="sofa" data-cap="Foam Replacement" data-sub="High-density foam fitting in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7d862feea7dc.jpg" alt="Foam replacement work" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7d862feea7dc.jpg" alt="Sofa foam replacement service in Noida – high density foam fitting by Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Foam Replacement</b><span>High-density foam</span></div>
       </div>
 
-      <div class="gitem" data-cat="sofa" data-cap="Spring Replacement" data-sub="Coil spring fitting">
+      <div class="gitem" data-cat="sofa" data-cap="Spring Replacement" data-sub="Coil spring fitting in Greater Noida West">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e37630650fdc.jpg" alt="Spring replacement" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e37630650fdc.jpg" alt="Sofa spring replacement in Greater Noida West – coil spring repair by Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Spring Replacement</b><span>Coil spring fitting</span></div>
       </div>
 
-      <div class="gitem" data-cat="sofa" data-cap="Polishing &amp; Detailing" data-sub="Wood frame refinish">
+      <div class="gitem" data-cat="sofa" data-cap="Polishing &amp; Detailing" data-sub="Wood frame refinish in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e372721137b0.jpg" alt="Polishing work" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e372721137b0.jpg" alt="Sofa wood frame polishing and refinishing in Ghaziabad – Sajawat furniture restoration" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Polishing &amp; Detailing</b><span>Wood frame refinish</span></div>
       </div>
 
-      <div class="gitem" data-cat="sofa" data-cap="Frame Welding" data-sub="Metal frame repair">
+      <div class="gitem" data-cat="sofa" data-cap="Frame Welding" data-sub="Metal frame repair in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/62dd588f9599.jpg" alt="Frame welding" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/62dd588f9599.jpg" alt="Sofa metal frame welding repair in Noida by Sajawat – furniture restoration" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Frame Welding</b><span>Metal frame repair</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="sofa" data-cap="Sofa Cushion Restuffing" data-sub="Soft foam + fibre filling">
+      <div class="gitem" data-cat="sofa" data-cap="Sofa Cushion Restuffing" data-sub="Soft foam + fibre filling in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3f3861fdbd3a.jpg" alt="Sofa cushion restuffing" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3f3861fdbd3a.jpg" alt="Sofa cushion restuffing with soft foam and fibre filling in Ghaziabad – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Sofa Cushion Restuffing</b><span>Soft foam + fibre</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="sofa" data-cap="Sofa Deep Cleaning" data-sub="Shampoo + stain removal">
+      <div class="gitem" data-cat="sofa" data-cap="Sofa Deep Cleaning" data-sub="Shampoo + stain removal in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7e95fe406fb0.jpg" alt="Sofa deep cleaning" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7e95fe406fb0.jpg" alt="Sofa deep cleaning and shampoo wash with stain removal in Noida by Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Sofa Deep Cleaning</b><span>Shampoo wash</span></div>
       </div>
 
       <!-- ============ UPHOLSTERY ============ -->
-      <div class="gitem" data-cat="upholstery" data-cap="Premium Sofa Upholstery" data-sub="New fabric being fitted">
+      <div class="gitem" data-cat="upholstery" data-cap="Premium Sofa Upholstery" data-sub="New fabric being fitted in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b0c55ddfef0c.jpg" alt="Premium sofa upholstery fabric" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b0c55ddfef0c.jpg" alt="Premium sofa upholstery fabric fitting in Ghaziabad – Sajawat fabric change service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Premium Sofa Upholstery</b><span>Fabric fitting</span></div>
       </div>
 
-      <div class="gitem" data-cat="upholstery" data-cap="Velvet Sofa Upholstery" data-sub="Designer fabric finish">
+      <div class="gitem" data-cat="upholstery" data-cap="Velvet Sofa Upholstery" data-sub="Designer fabric finish in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9d65d45a7bd0.jpg" alt="Velvet sofa upholstery" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9d65d45a7bd0.jpg" alt="Velvet sofa upholstery with designer fabric finish in Noida – Sajawat upholstery" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Velvet Sofa Upholstery</b><span>Designer fabric</span></div>
       </div>
 
-      <div class="gitem" data-cat="upholstery" data-cap="Designer Fabric Sofa" data-sub="Custom print upholstery">
+      <div class="gitem" data-cat="upholstery" data-cap="Designer Fabric Sofa" data-sub="Custom print upholstery in Greater Noida West">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b3c247d52da5.png" alt="Designer fabric sofa" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b3c247d52da5.png" alt="Designer fabric sofa with custom print upholstery in Greater Noida West – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Designer Fabric Sofa</b><span>Custom print</span></div>
       </div>
 
-      <div class="gitem" data-cat="upholstery" data-cap="Cushion Refilling" data-sub="Memory foam upgrade">
+      <div class="gitem" data-cat="upholstery" data-cap="Cushion Refilling" data-sub="Memory foam upgrade in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3f3861fdbd3a.jpg" alt="Cushion refilling" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3f3861fdbd3a.jpg" alt="Sofa cushion refilling with memory foam upgrade in Ghaziabad – Sajawat service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Cushion Refilling</b><span>Memory foam upgrade</span></div>
       </div>
 
-      <div class="gitem" data-cat="upholstery" data-cap="Recliner Upholstery" data-sub="Custom leatherette">
+      <div class="gitem" data-cat="upholstery" data-cap="Recliner Upholstery" data-sub="Custom leatherette in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7e95fe406fb0.jpg" alt="Recliner upholstery" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7e95fe406fb0.jpg" alt="Recliner sofa upholstery with custom leatherette fabric in Noida – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Recliner Upholstery</b><span>Custom leatherette</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="upholstery" data-cap="Dining Bench Upholstery" data-sub="Wood + fabric combo">
+      <div class="gitem" data-cat="upholstery" data-cap="Dining Bench Upholstery" data-sub="Wood + fabric combo in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/58f1ea034c84.jpg" alt="Dining bench upholstery" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/58f1ea034c84.jpg" alt="Dining bench upholstery with wood and fabric combo in Ghaziabad – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Dining Bench Upholstery</b><span>Wood + fabric</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="upholstery" data-cap="Office Seat Recover" data-sub="Breathable mesh fabric">
+      <div class="gitem" data-cat="upholstery" data-cap="Office Seat Recover" data-sub="Breathable mesh fabric in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a2d2b614a977.jpg" alt="Office seat recover" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a2d2b614a977.jpg" alt="Office chair seat recovering with breathable mesh fabric in Noida – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Office Seat Recover</b><span>Mesh fabric</span></div>
       </div>
 
       <!-- ============ CURTAINS ============ -->
-      <div class="gitem tall" data-cat="curtains" data-cap="Elegant Curtains" data-sub="Custom stitched drapes">
+      <div class="gitem tall" data-cat="curtains" data-cap="Elegant Curtains" data-sub="Custom stitched drapes in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/505d809d3dbd.jpg" alt="Elegant curtains" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/505d809d3dbd.jpg" alt="Elegant custom stitched curtains for living room in Ghaziabad – Sajawat curtain stitching" loading="lazy" width="400" height="600"/>
         <div class="meta"><b>Elegant Curtains</b><span>Custom stitched</span></div>
       </div>
 
-      <div class="gitem" data-cat="curtains" data-cap="Sheer Curtains" data-sub="Living room fitting">
+      <div class="gitem" data-cat="curtains" data-cap="Sheer Curtains" data-sub="Living room fitting in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/140c94dad20f.jpg" alt="Sheer curtains" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/140c94dad20f.jpg" alt="Sheer curtains for living room fitting in Noida – Sajawat curtain stitching service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Sheer Curtains</b><span>Living room fitting</span></div>
       </div>
 
-      <div class="gitem" data-cat="curtains" data-cap="Blackout Curtains" data-sub="Bedroom fitting">
+      <div class="gitem" data-cat="curtains" data-cap="Blackout Curtains" data-sub="Bedroom fitting in Greater Noida West">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/70275e9031b3.jpg" alt="Blackout curtains" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/70275e9031b3.jpg" alt="Blackout curtains for bedroom fitting in Greater Noida West – Sajawat custom stitching" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Blackout Curtains</b><span>Bedroom fitting</span></div>
       </div>
 
-      <div class="gitem" data-cat="curtains" data-cap="Roman Blinds" data-sub="Custom stitched">
+      <div class="gitem" data-cat="curtains" data-cap="Roman Blinds" data-sub="Custom stitched in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4eba969b10f2.jpeg" alt="Roman blinds" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4eba969b10f2.jpeg" alt="Custom stitched Roman blinds for windows in Ghaziabad – Sajawat curtain service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Roman Blinds</b><span>Custom stitched</span></div>
       </div>
 
-      <div class="gitem" data-cat="curtains" data-cap="Layered Curtains" data-sub="Sheer + blackout combo">
+      <div class="gitem" data-cat="curtains" data-cap="Layered Curtains" data-sub="Sheer + blackout combo in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/047b1555a0dc.webp" alt="Layered curtains" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/047b1555a0dc.webp" alt="Layered curtains with sheer and blackout combo in Noida – Sajawat curtain stitching" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Layered Curtains</b><span>Sheer + blackout</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="curtains" data-cap="Door Parda Set" data-sub="Full-length drape">
+      <div class="gitem" data-cat="curtains" data-cap="Door Parda Set" data-sub="Full-length drape in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/93f017bb8809.jpg" alt="Door parda set" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/93f017bb8809.jpg" alt="Full length door parda set in Ghaziabad – Sajawat custom curtain stitching" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Door Parda Set</b><span>Full-length drape</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="curtains" data-cap="Kitchen Curtains" data-sub="Short cafe style">
+      <div class="gitem" data-cat="curtains" data-cap="Kitchen Curtains" data-sub="Short cafe style in Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/91822e676905.png" alt="Kitchen curtains" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/91822e676905.png" alt="Short cafe style kitchen curtains in Noida – Sajawat custom stitching service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Kitchen Curtains</b><span>Cafe style</span></div>
       </div>
 
       <!-- ============ HANDLOOM ============ -->
-      <div class="gitem" data-cat="handloom" data-cap="Handloom Bedsheet" data-sub="Pure cotton, traditional print">
+      <div class="gitem" data-cat="handloom" data-cap="Handloom Bedsheet" data-sub="Pure cotton traditional print – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d5c963875747.jpg" alt="Handloom bedsheet" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d5c963875747.jpg" alt="Pure cotton handloom bedsheet with traditional print in Ghaziabad – Sajawat handloom" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Handloom Bedsheet</b><span>Pure cotton</span></div>
       </div>
 
-      <div class="gitem tall" data-cat="handloom" data-cap="Traditional Print Bedsheet" data-sub="Block print design">
+      <div class="gitem tall" data-cat="handloom" data-cap="Traditional Print Bedsheet" data-sub="Block print design – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f0bea432de3f.jpg" alt="Traditional print bedsheet" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f0bea432de3f.jpg" alt="Traditional block print handloom bedsheet in Noida – Sajawat handloom collection" loading="lazy" width="400" height="600"/>
         <div class="meta"><b>Traditional Print</b><span>Block print design</span></div>
       </div>
 
-      <div class="gitem" data-cat="handloom" data-cap="Handloom Weaving" data-sub="Artisan at work">
+      <div class="gitem" data-cat="handloom" data-cap="Handloom Weaving" data-sub="Artisan at work – Greater Noida West">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/840c051d8413.jpg" alt="Handloom weaving" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/840c051d8413.jpg" alt="Handloom weaving artisan at work in Greater Noida West – Sajawat handmade fabrics" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Handloom Weaving</b><span>Artisan at work</span></div>
       </div>
 
-      <div class="gitem" data-cat="handloom" data-cap="Jaipuri Print Bedsheet" data-sub="Traditional design">
+      <div class="gitem" data-cat="handloom" data-cap="Jaipuri Print Bedsheet" data-sub="Traditional design – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b42db515ecd6.jpg" alt="Jaipuri print bedsheet" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b42db515ecd6.jpg" alt="Jaipuri print handloom bedsheet with traditional design in Ghaziabad – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Jaipuri Print</b><span>Traditional design</span></div>
       </div>
 
-      <div class="gitem" data-cat="handloom" data-cap="Loom in Action" data-sub="Traditional weaving process">
+      <div class="gitem" data-cat="handloom" data-cap="Loom in Action" data-sub="Traditional weaving process – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6f8ee395700f.jpg" alt="Loom in action" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6f8ee395700f.jpg" alt="Traditional handloom weaving process in action – Sajawat Noida handloom workshop" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Loom in Action</b><span>Traditional weaving</span></div>
       </div>
 
-      <div class="gitem" data-cat="handloom" data-cap="Cotton Dohar" data-sub="Lightweight summer quilt">
+      <div class="gitem" data-cat="handloom" data-cap="Cotton Dohar" data-sub="Lightweight summer quilt – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ef9aa93eda74.jpg" alt="Cotton dohar" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ef9aa93eda74.jpg" alt="Lightweight cotton dohar summer quilt in Ghaziabad – Sajawat handloom product" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Cotton Dohar</b><span>Summer quilt</span></div>
       </div>
 
-      <div class="gitem" data-cat="handloom" data-cap="Block Print Process" data-sub="Hand printing on fabric">
+      <div class="gitem" data-cat="handloom" data-cap="Block Print Process" data-sub="Hand printing on fabric – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/00ef73a0b7b8.png" alt="Block print process" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/00ef73a0b7b8.png" alt="Hand block printing process on handloom fabric in Noida – Sajawat traditional craft" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Block Print Process</b><span>Hand printing</span></div>
       </div>
 
-      <div class="gitem" data-cat="handloom" data-cap="Natural Dye Process" data-sub="Traditional coloring">
+      <div class="gitem" data-cat="handloom" data-cap="Natural Dye Process" data-sub="Traditional coloring – Greater Noida West">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/abe0bb065f21.jpg" alt="Natural dye process" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/abe0bb065f21.jpg" alt="Natural dye coloring process for handloom fabric in Greater Noida West – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Natural Dye Process</b><span>Traditional coloring</span></div>
       </div>
 
-      <div class="gitem" data-cat="handloom" data-cap="Weaving Detail" data-sub="Close-up of warp &amp; weft">
+      <div class="gitem" data-cat="handloom" data-cap="Weaving Detail" data-sub="Close-up of warp &amp; weft – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f9a910fb53a4.jpg" alt="Weaving detail" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f9a910fb53a4.jpg" alt="Close-up of handloom weaving detail showing warp and weft – Sajawat Ghaziabad" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Weaving Detail</b><span>Warp &amp; weft</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="handloom" data-cap="Handloom Fabric Rolls" data-sub="Fresh stock arrival">
+      <div class="gitem" data-cat="handloom" data-cap="Handloom Fabric Rolls" data-sub="Fresh stock arrival – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b6b854412e20.jpg" alt="Handloom fabric rolls" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b6b854412e20.jpg" alt="Fresh handloom fabric rolls stock arrival in Noida – Sajawat handloom collection" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Handloom Fabric Rolls</b><span>Fresh stock</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="handloom" data-cap="Cotton Sofa Throw" data-sub="Handwoven throw">
+      <div class="gitem" data-cat="handloom" data-cap="Cotton Sofa Throw" data-sub="Handwoven throw – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/82efd582cbd0.jpg" alt="Cotton sofa throw" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/82efd582cbd0.jpg" alt="Handwoven cotton sofa throw in Ghaziabad – Sajawat handloom home furnishing" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Cotton Sofa Throw</b><span>Handwoven</span></div>
       </div>
 
       <!-- ============ CHAIRS ============ -->
-      <div class="gitem" data-cat="chairs" data-cap="Dining Chair Restoration" data-sub="Re-upholstered seat">
+      <div class="gitem" data-cat="chairs" data-cap="Dining Chair Restoration" data-sub="Re-upholstered seat – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/58f1ea034c84.jpg" alt="Dining chair restoration" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/58f1ea034c84.jpg" alt="Dining chair restoration with re-upholstered seat in Ghaziabad – Sajawat chair repair" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Dining Chair Restoration</b><span>Re-upholstered</span></div>
       </div>
 
-      <div class="gitem" data-cat="chairs" data-cap="Office Chair Repair" data-sub="Re-upholstered seat &amp; back">
+      <div class="gitem" data-cat="chairs" data-cap="Office Chair Repair" data-sub="Re-upholstered seat &amp; back – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a2d2b614a977.jpg" alt="Office chair repair" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a2d2b614a977.jpg" alt="Office chair repair with re-upholstered seat and back in Noida – Sajawat chair service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Office Chair Repair</b><span>Re-upholstered</span></div>
       </div>
 
-      <div class="gitem tall" data-cat="chairs" data-cap="Vintage Chair Restore" data-sub="Wood polish + upholstery">
+      <div class="gitem tall" data-cat="chairs" data-cap="Vintage Chair Restore" data-sub="Wood polish + upholstery – Greater Noida West">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/995310297aea.jpg" alt="Vintage chair restoration" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/995310297aea.jpg" alt="Vintage chair restoration with wood polish and upholstery in Greater Noida West – Sajawat" loading="lazy" width="400" height="600"/>
         <div class="meta"><b>Vintage Chair Restore</b><span>Polish + upholstery</span></div>
       </div>
 
-      <div class="gitem" data-cat="chairs" data-cap="Farmhouse Chair Repair" data-sub="Cane + upholstery">
+      <div class="gitem" data-cat="chairs" data-cap="Farmhouse Chair Repair" data-sub="Cane + upholstery – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0b77b87a04d7.jpg" alt="Farmhouse chair repair" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0b77b87a04d7.jpg" alt="Farmhouse chair repair with cane and upholstery in Ghaziabad – Sajawat furniture repair" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Farmhouse Chair Repair</b><span>Cane + upholstery</span></div>
       </div>
 
-      <div class="gitem" data-cat="chairs" data-cap="Chair Cushion Refill" data-sub="New foam + cover">
+      <div class="gitem" data-cat="chairs" data-cap="Chair Cushion Refill" data-sub="New foam + cover – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/549c99ec586e.jpg" alt="Chair cushion refill" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/549c99ec586e.jpg" alt="Chair cushion refill with new foam and cover in Noida – Sajawat chair cushion service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Chair Cushion Refill</b><span>New foam + cover</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="chairs" data-cap="Bar Stool Repair" data-sub="Height + cushion fix">
+      <div class="gitem" data-cat="chairs" data-cap="Bar Stool Repair" data-sub="Height + cushion fix – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/97ce4879fca1.jpg" alt="Bar stool repair" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/97ce4879fca1.jpg" alt="Bar stool repair with height and cushion fix in Ghaziabad – Sajawat furniture service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Bar Stool Repair</b><span>Cushion fix</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="chairs" data-cap="Plastic Chair Cushion" data-sub="Tie-on seat pad">
+      <div class="gitem" data-cat="chairs" data-cap="Plastic Chair Cushion" data-sub="Tie-on seat pad – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/79854e62e999.jpg" alt="Plastic chair cushion" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/79854e62e999.jpg" alt="Plastic chair tie-on seat pad cushion in Noida – Sajawat custom chair cushion" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Plastic Chair Cushion</b><span>Tie-on seat pad</span></div>
       </div>
 
       <!-- ============ CUSHIONS ============ -->
-      <div class="gitem" data-cat="cushions" data-cap="Decorative Cushions" data-sub="Handmade cushion covers">
+      <div class="gitem" data-cat="cushions" data-cap="Decorative Cushions" data-sub="Handmade cushion covers – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b6b854412e20.jpg" alt="Decorative cushion covers" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b6b854412e20.jpg" alt="Handmade decorative cushion covers in Ghaziabad – Sajawat custom cushion service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Decorative Cushions</b><span>Handmade</span></div>
       </div>
 
-      <div class="gitem" data-cat="cushions" data-cap="Colorful Cushions Set" data-sub="Matching cushion covers">
+      <div class="gitem" data-cat="cushions" data-cap="Colorful Cushions Set" data-sub="Matching cushion covers – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/82efd582cbd0.jpg" alt="Colorful cushion covers" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/82efd582cbd0.jpg" alt="Colorful matching cushion covers set in Noida – Sajawat handloom cushion collection" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Colorful Cushions Set</b><span>Matching covers</span></div>
       </div>
 
-      <div class="gitem" data-cat="cushions" data-cap="Embroidered Cushion" data-sub="Hand-stitched">
+      <div class="gitem" data-cat="cushions" data-cap="Embroidered Cushion" data-sub="Hand-stitched – Greater Noida West">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9969d6bf5768.jpg" alt="Embroidered cushion cover" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9969d6bf5768.jpg" alt="Hand-stitched embroidered cushion cover in Greater Noida West – Sajawat handmade cushion" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Embroidered Cushion</b><span>Hand-stitched</span></div>
       </div>
 
-      <div class="gitem" data-cat="cushions" data-cap="Boho Cushion Set" data-sub="Tasseled design">
+      <div class="gitem" data-cat="cushions" data-cap="Boho Cushion Set" data-sub="Tasseled design – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5357c6775c6d.png" alt="Boho cushion set" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5357c6775c6d.png" alt="Boho tasseled cushion set for sofa in Ghaziabad – Sajawat decorative cushion collection" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Boho Cushion Set</b><span>Tasseled design</span></div>
       </div>
 
-      <div class="gitem" data-cat="cushions" data-cap="Velvet Cushion Covers" data-sub="Premium fabric">
+      <div class="gitem" data-cat="cushions" data-cap="Velvet Cushion Covers" data-sub="Premium fabric – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cfa925612867.jpg" alt="Velvet cushion covers" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cfa925612867.jpg" alt="Premium velvet cushion covers in Noida – Sajawat custom cushion stitching" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Velvet Cushion Covers</b><span>Premium fabric</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="cushions" data-cap="Chair Pad Set" data-sub="Set of 4 pads">
+      <div class="gitem" data-cat="cushions" data-cap="Chair Pad Set" data-sub="Set of 4 pads – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d5c963875747.jpg" alt="Chair pad set" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d5c963875747.jpg" alt="Set of 4 chair pad cushions with tie-on in Ghaziabad – Sajawat chair cushion service" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Chair Pad Set</b><span>Set of 4</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="cushions" data-cap="Printed Cushion Covers" data-sub="Cotton block print">
+      <div class="gitem" data-cat="cushions" data-cap="Printed Cushion Covers" data-sub="Cotton block print – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f0bea432de3f.jpg" alt="Printed cushion covers" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/f0bea432de3f.jpg" alt="Cotton block print printed cushion covers in Noida – Sajawat handloom cushion cover" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Printed Cushion Covers</b><span>Block print</span></div>
       </div>
 
       <!-- ============ LIVING ROOM / DECOR ============ -->
-      <div class="gitem" data-cat="decor" data-cap="Living Room Decor" data-sub="Complete makeover">
+      <div class="gitem" data-cat="decor" data-cap="Living Room Decor" data-sub="Complete makeover in Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/97ce4879fca1.jpg" alt="Living room decor" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/97ce4879fca1.jpg" alt="Complete living room makeover with restored sofa and curtains in Ghaziabad – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Living Room Decor</b><span>Complete makeover</span></div>
       </div>
 
-      <div class="gitem" data-cat="decor" data-cap="Cozy Living Space" data-sub="Sofa &amp; cushions combined">
+      <div class="gitem" data-cat="decor" data-cap="Cozy Living Space" data-sub="Sofa + cushions combined – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/79854e62e999.jpg" alt="Cozy living space" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/79854e62e999.jpg" alt="Cozy living space with restored sofa and matching cushions in Noida – Sajawat interiors" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Cozy Living Space</b><span>Sofa + cushions</span></div>
       </div>
 
-      <div class="gitem" data-cat="decor" data-cap="Modern Living Room" data-sub="Sofa + curtain combo">
+      <div class="gitem" data-cat="decor" data-cap="Modern Living Room" data-sub="Sofa + curtain combo – Greater Noida West">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/93f017bb8809.jpg" alt="Modern living room" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/93f017bb8809.jpg" alt="Modern living room with restored sofa and custom curtains in Greater Noida West – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Modern Living Room</b><span>Sofa + curtain combo</span></div>
       </div>
 
-      <div class="gitem" data-cat="decor" data-cap="Cozy Reading Corner" data-sub="Chair + cushion + curtain">
+      <div class="gitem" data-cat="decor" data-cap="Cozy Reading Corner" data-sub="Chair + cushion + curtain – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/91822e676905.png" alt="Cozy reading corner" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/91822e676905.png" alt="Cozy reading corner with restored chair, cushions and curtains in Ghaziabad – Sajawat" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Cozy Reading Corner</b><span>Chair + curtain</span></div>
       </div>
 
-      <div class="gitem" data-cat="decor" data-cap="Heritage Living Room" data-sub="Antique sofa restored">
+      <div class="gitem" data-cat="decor" data-cap="Heritage Living Room" data-sub="Antique sofa restored – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/89659a34eabb.jpeg" alt="Heritage living room" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/89659a34eabb.jpeg" alt="Heritage living room with antique sofa restored by Sajawat in Noida – furniture restoration" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Heritage Living Room</b><span>Antique restored</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="decor" data-cap="Kids Room Decor" data-sub="Sofa + parda combo">
+      <div class="gitem" data-cat="decor" data-cap="Kids Room Decor" data-sub="Sofa + parda combo – Ghaziabad">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/70275e9031b3.jpg" alt="Kids room decor" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/70275e9031b3.jpg" alt="Kids room decor with restored sofa and custom parda in Ghaziabad – Sajawat kids room" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Kids Room Decor</b><span>Sofa + parda</span></div>
       </div>
 
-      <!-- NEW -->
-      <div class="gitem" data-cat="decor" data-cap="Balcony Seating" data-sub="Outdoor cushion set">
+      <div class="gitem" data-cat="decor" data-cap="Balcony Seating" data-sub="Outdoor cushion set – Noida">
         <div class="zoom-ic">🔍</div>
-        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4eba969b10f2.jpeg" alt="Balcony seating" loading="lazy"/>
+        <img src="https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/4eba969b10f2.jpeg" alt="Balcony seating with outdoor cushion set in Noida – Sajawat outdoor furniture cushion" loading="lazy" width="400" height="400"/>
         <div class="meta"><b>Balcony Seating</b><span>Outdoor cushions</span></div>
       </div>
 
@@ -550,30 +523,52 @@
   </div>
 </section>
 
+<!-- ============ NEW: Service Areas Section (Near Me SEO) ============ -->
+<section class="gallery-areas" id="areas">
+  <div class="container">
+    <h2>Yeh Kaam In Areas Mein Kiye Gaye Hain</h2>
+    <p class="sub">Ghaziabad, Noida aur Greater Noida West ke customers ke liye doorstep service.</p>
+    <div class="grid">
+      <a href="sofa-repair-ghaziabad.html" class="loc">
+        <h3>📍 Ghaziabad</h3>
+        <p>Indirapuram, Vaishali, Vasundhara, Raj Nagar, Kavi Nagar, Crossing Republik — sofa repair, upholstery, curtain stitching.</p>
+        <span class="arrow">Ghaziabad Services Dekhein →</span>
+      </a>
+      <a href="sofa-repair-noida.html" class="loc">
+        <h3>📍 Noida</h3>
+        <p>Sector 62, 18, 15, 50, 76, 78, 137, Noida Extension — sofa repair, chair repair, handloom bedsheets.</p>
+        <span class="arrow">Noida Services Dekhein →</span>
+      </a>
+      <a href="sofa-repair-greater-noida-west.html" class="loc">
+        <h3>📍 Greater Noida West</h3>
+        <p>Gaur City 1 &amp; 2, Shahberi, Cherry County, Ace City, Supertech Eco Village — same-day doorstep service.</p>
+        <span class="arrow">Greater Noida West Dekhein →</span>
+      </a>
+    </div>
+  </div>
+</section>
 
 <!-- CTA banner -->
 <section style="padding:50px 0 80px">
   <div class="container">
     <div class="cta-banner reveal">
       <h2>Aapke Ghar Ke Liye Bhi Kuch Banaayein?</h2>
-      <p>Gallery pasand aayi? Ab aapki baari. Free estimate ke liye abhi sampark karein.</p>
+      <p>Gallery pasand aayi? Ab aapki baari. Free estimate ke liye abhi sampark karein — Ghaziabad, Noida &amp; Greater Noida West mein.</p>
       <div class="btns">
         <a href="#" class="btn btn-wa" onclick="return openWA('Hello Sajawat! Mujhe gallery pasand aayi, free estimate chahiye.')">💬 WhatsApp Karein</a>
-        <!-- CHANGED: yahan qf-trigger class + href="#" -->
         <a href="#" class="btn btn-light qf-trigger" data-service="Gallery Estimate">📩 Estimate Form Bharein</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Footer -->
+<!-- Footer with Service Areas links -->
 <footer>
   <div class="container">
     <div class="f-grid">
       <div>
         <div class="logo" style="color:#fff;margin-bottom:16px"><span class="mark">S</span><span>Sajawat<small style="color:#C9BBA6">Intiriors &amp; SOFA REPAIR</small></span></div>
-        <p>Purani cheezon ko naya roop dene aur haath se buni khoobsurti ko ghar-ghar pahunchane ka kaam.
-           Quality, samay aur imaandari — teeno hamari pehchan.</p>
+        <p>Ghaziabad, Noida aur Greater Noida West mein 10+ saal ka bharosa. Sofa repair, upholstery, curtains aur handmade handloom products.</p>
         <div class="social-row" style="margin-top:18px">
           <a href="#" title="Facebook">📘</a>
           <a href="#" title="Instagram">📷</a>
@@ -585,31 +580,31 @@
         <h4>Quick Links</h4>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="about.html">About Us</a></li>
           <li><a href="index.html#services">Services</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
           <li><a href="index.html#reviews">Reviews</a></li>
           <li><a href="index.html#contact">Contact</a></li>
         </ul>
       </div>
       <div>
-        <h4>Services</h4>
+        <h4>Service Areas</h4>
         <ul>
-          <li><a href="index.html#services">Sofa Repair</a></li>
-          <li><a href="index.html#services">Sofa Upholstery</a></li>
-          <li><a href="index.html#services">Curtains &amp; Blinds</a></li>
-          <li><a href="index.html#services">Handloom Bedsheets</a></li>
-          <li><a href="index.html#services">Chair Repair</a></li>
-          <li><a href="index.html#services">Cushions &amp; Covers</a></li>
+          <li><a href="sofa-repair-ghaziabad.html">Sofa Repair Ghaziabad</a></li>
+          <li><a href="sofa-repair-noida.html">Sofa Repair Noida</a></li>
+          <li><a href="sofa-repair-greater-noida-west.html">Sofa Repair Greater Noida West</a></li>
+          <li><a href="sofa-repair-ghaziabad.html">Upholstery Ghaziabad</a></li>
+          <li><a href="sofa-repair-noida.html">Curtain Stitching Noida</a></li>
+          <li><a href="sofa-repair-greater-noida-west.html">Handloom Bedsheets Greater Noida West</a></li>
         </ul>
       </div>
       <div>
         <h4>Get in Touch</h4>
         <ul>
           <li>📞 +91 9810314258</li>
-          <li>📍 Add: Shop No-4, Shahzad Market. Opp. Radha Swami Satsang. Shahberi Greater Noida West, Ghaziabad [Uttar Pradesh]</li>
+          <li>📍 Shop No-4, Shahzad Market, Opp. Radha Swami Satsang, Shahberi, Greater Noida West, Ghaziabad, UP 201009</li>
           <li>🕘 Mon – Sun: 9:00 AM – 10:00 PM</li>
-          <li>🚚 Delivery & Pickup (Charges Apply)</li>
+          <li>🚚 Delivery &amp; Pickup (Charges Apply)</li>
           <li>✅ 6-Month Warranty</li>
         </ul>
         <a href="#" class="btn btn-wa btn-sm" style="margin-top:14px" onclick="return openWA('Hello Sajawat!')">💬 WhatsApp Us</a>
@@ -636,7 +631,7 @@
   </div>
 </div>
 
-<!-- ============ NEW: Floating Call Button (RED LIVE) ============ -->
+<!-- Floating Call Button -->
 <a href="tel:+919810314258" class="call-float" aria-label="Call Now">
   <span class="live-dot"></span>
   <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -649,7 +644,7 @@
   <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.7 1.4 5.7 1.4h.1c6.5 0 11.9-5.4 11.9-12S22.5 3 16 3zm0 21.9c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.3-.4c-1-1.6-1.6-3.4-1.6-5.2 0-5.5 4.9-10.4 11.2-10.4S27.5 8.9 27.5 15 22.3 24.9 16 24.9zm5.6-7.4c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.5 0-.7-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.9 6.1 5.3.9.4 1.5.6 2 .7.9.3 1.7.3 2.3.2.7-.1 2-.9 2.3-1.7.3-.8.3-1.5.2-1.7-.1-.2-.3-.3-.6-.5z"/></svg>
 </a>
 
-<!-- ============ NEW: Quote Modal ============ -->
+<!-- Quote Modal -->
 <div class="qf-overlay" id="qfOverlay" role="dialog" aria-modal="true" aria-labelledby="qfTitle">
   <div class="qf-modal">
     <button class="qf-close" id="qfClose" aria-label="Close">✕</button>
@@ -691,14 +686,87 @@
   </div>
 </div>
 
+<!-- ============ SCHEMA MARKUP (CRITICAL for Gallery SEO) ============ -->
+<!-- 1) Breadcrumb + Organization -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem","position": 1,"name": "Home","item": "https://sajawat.in/"},
+    {"@type": "ListItem","position": 2,"name": "Gallery","item": "https://sajawat.in/Gallery.html"}
+  ]
+}
+</script>
+
+<!-- 2) LocalBusiness with areaServed -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FurnitureStore",
+  "name": "Sajawat - Handloom & Sofa Repair",
+  "image": "https://sajawat.in/assets/images/shopfront.webp",
+  "@id": "https://sajawat.in/#business",
+  "url": "https://sajawat.in/Gallery.html",
+  "telephone": "+91-9810314258",
+  "priceRange": "₹₹",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Shop No-4, Shahzad Market, Opp. Radha Swami Satsang, Shahberi",
+    "addressLocality": "Greater Noida West",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "201009",
+    "addressCountry": "IN"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Ghaziabad"},
+    {"@type": "City", "name": "Noida"},
+    {"@type": "City", "name": "Greater Noida West"}
+  ],
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:00",
+    "closes": "22:00"
+  }
+}
+</script>
+
+<!-- 3) ImageGallery Schema (rank gallery images) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "Sajawat Gallery - Sofa Repair & Handloom Work",
+  "description": "Real photos of sofa repair, upholstery, curtain stitching, handloom bedsheets & chair repair in Ghaziabad, Noida & Greater Noida West.",
+  "url": "https://sajawat.in/Gallery.html",
+  "about": [
+    {"@type": "Thing", "name": "Sofa Repair in Ghaziabad"},
+    {"@type": "Thing", "name": "Sofa Upholstery in Noida"},
+    {"@type": "Thing", "name": "Curtain Stitching in Greater Noida West"},
+    {"@type": "Thing", "name": "Handloom Bedsheets"}
+  ],
+  "image": [
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ca7c130a15d4.jpg", "name": "Sofa Frame Restoration in Ghaziabad", "description": "Sofa frame restoration workshop in Ghaziabad – Sajawat", "width": "400", "height": "400"},
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7d862feea7dc.jpg", "name": "Sofa Foam Replacement in Noida", "description": "High density sofa foam replacement in Noida – Sajawat", "width": "400", "height": "400"},
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e37630650fdc.jpg", "name": "Sofa Spring Replacement Greater Noida West", "description": "Coil spring replacement in Greater Noida West – Sajawat", "width": "400", "height": "400"},
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b0c55ddfef0c.jpg", "name": "Premium Sofa Upholstery Ghaziabad", "description": "Premium sofa upholstery fabric fitting in Ghaziabad – Sajawat", "width": "400", "height": "400"},
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/505d809d3dbd.jpg", "name": "Custom Curtains Ghaziabad", "description": "Elegant custom stitched curtains in Ghaziabad – Sajawat", "width": "400", "height": "600"},
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d5c963875747.jpg", "name": "Handloom Bedsheet Ghaziabad", "description": "Pure cotton handloom bedsheet in Ghaziabad – Sajawat", "width": "400", "height": "400"},
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/58f1ea034c84.jpg", "name": "Dining Chair Restoration Ghaziabad", "description": "Dining chair re-upholstery in Ghaziabad – Sajawat", "width": "400", "height": "400"},
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/82efd582cbd0.jpg", "name": "Cushion Covers Noida", "description": "Colorful cushion covers set in Noida – Sajawat", "width": "400", "height": "400"},
+    {"@type": "ImageObject", "contentUrl": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/97ce4879fca1.jpg", "name": "Living Room Makeover Ghaziabad", "description": "Complete living room makeover with restored sofa in Ghaziabad – Sajawat", "width": "400", "height": "400"}
+  ]
+}
+</script>
+
+<!-- ============ SCRIPTS ============ -->
 <script src="assets/js/index.js"></script>
 <script src="assets/js/Gallery.js"></script>
 
-<!-- ============ NEW: Quote Modal Logic ============ -->
 <script>
 (function () {
   'use strict';
-
   var WA_NUMBER = '919810314258';
   var overlay   = document.getElementById('qfOverlay');
   var closeBtn  = document.getElementById('qfClose');
@@ -707,15 +775,11 @@
   var nameIn    = document.getElementById('qfName');
   var phoneIn   = document.getElementById('qfPhone');
   var msgIn     = document.getElementById('qfMsg');
-
   if (!overlay) return;
 
-  /* ---------- OPEN ---------- */
   function openQuote(prefillService) {
     overlay.classList.add('open');
     document.body.style.overflow = 'hidden';
-
-    // try to match a select option with the prefill string
     if (prefillService) {
       var matched = false;
       for (var i = 0; i < serviceIn.options.length; i++) {
@@ -726,7 +790,6 @@
           break;
         }
       }
-      // if no exact match, keep default or find partial
       if (!matched) {
         for (var j = 0; j < serviceIn.options.length; j++) {
           if (prefillService.toLowerCase().indexOf(serviceIn.options[j].value.toLowerCase()) !== -1) {
@@ -738,63 +801,38 @@
     }
     setTimeout(function () { nameIn.focus(); }, 120);
   }
-
-  /* ---------- CLOSE ---------- */
   function closeQuote() {
     overlay.classList.remove('open');
     document.body.style.overflow = '';
   }
-
-  /* ---------- Wire all .qf-trigger buttons ---------- */
   document.querySelectorAll('.qf-trigger').forEach(function (link) {
     link.addEventListener('click', function (e) {
       e.preventDefault();
       e.stopPropagation();
-
-      var svc = link.getAttribute('data-service') || '';
-      openQuote(svc);
+      openQuote(link.getAttribute('data-service') || '');
     });
   });
-
-  /* ---------- Controls ---------- */
   closeBtn.addEventListener('click', closeQuote);
-  overlay.addEventListener('click', function (e) {
-    if (e.target === overlay) closeQuote();
-  });
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) closeQuote(); });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && overlay.classList.contains('open')) closeQuote();
   });
-
-  /* ---------- Submit → WhatsApp ---------- */
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-
     var name  = nameIn.value.trim();
     var phone = phoneIn.value.trim();
     var svc   = serviceIn.value;
     var msg   = msgIn.value.trim();
-
-    if (!name || !phone) {
-      alert('Kripya apna naam aur mobile number bharein.');
-      return;
-    }
-
-    var text  = 'Hello Sajawat! 🙏\n\n';
-    text += '*Free Estimate Request*\n';
+    if (!name || !phone) { alert('Kripya apna naam aur mobile number bharein.'); return; }
+    var text  = 'Hello Sajawat! 🙏\n\n*Free Estimate Request*\n';
     text += '👤 Name: ' + name + '\n';
     text += '📞 Phone: ' + phone + '\n';
     if (svc) text += '🛠️ Service: ' + svc + '\n';
     if (msg) text += '📝 Message: ' + msg + '\n';
-
-    window.open(
-      'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text),
-      '_blank'
-    );
-
+    window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text), '_blank');
     form.reset();
     closeQuote();
   });
-
   console.log('[QuoteModal] Ready');
 })();
 </script>
